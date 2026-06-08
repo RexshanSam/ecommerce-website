@@ -1,0 +1,32 @@
+.login,
+.register {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.login h2,
+.register h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login form,
+.register form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login p,
+.register p {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.login a,
+.register a {
+    color: #007bff;
+}

@@ -1,0 +1,31 @@
+.Nav {
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+
+.Nav h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.Nav>ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.Nav>ul>li>a {
+    font-size: 1.08rem;
+    color: white;
+    font-weight: 600;
+}
+
+.Nav button {
+    background: #dc3545;
+}
+
+.Nav button:hover {
+    background: #c82333;
+}

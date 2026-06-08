@@ -1,0 +1,42 @@
+.Loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.Loading>div {
+    height: 70px;
+    width: 70px;
+    border: 5px solid red;
+    border-top: 5px solid rgb(0, 0, 0);
+    animation: Load 2s infinite linear;
+    border-radius: 50%;
+}
+
+@keyframes Load {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(60deg);
+    }
+
+    50% {
+        transform: rotate(180deg);
+    }
+
+    60% {
+        transform: rotate(240deg);
+    }
+
+    70% {
+        transform: rotate(300deg);
+    }
+
+    100% {
+
+        transform: rotate(360deg);
+    }
+}
